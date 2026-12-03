@@ -8,6 +8,7 @@ shutter controller notes on prototype:
 - **R17** change from 100 ohms to 27 ohms
 - **C10** DNP
 - **C11** the polarity is wrong on the supercap footprint
+- **C11** change value to 0.5F at 12V, p/n CPM-12R0L504R-TW (d/k p/n 4688-CPM-12R0L504R-TW-ND)
 
 Next PCB revision:
 
