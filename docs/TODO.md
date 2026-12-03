@@ -11,4 +11,4 @@ shutter controller notes on prototype:
 
 Next PCB revision:
 
-- Place components on the top side wherever possible.
+- Place components on the top side wherever possible.  
